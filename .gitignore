@@ -20,6 +20,20 @@ env/
 .vscode/
 .DS_Store
 Thumbs.db
+~$*
+
+# Local review/export scratch files
+tmp/
+tmp_*
+ppt_review/
+*.html
+
+# Local submission/export bundles and duplicate working copies
+outputs - 副本/
+整理/
+xcai0330_jkim5692_zshi0774_all/
+*.pptx
+/pipeline.png
 
 # Dataset and local experiment artifacts
 Charades/

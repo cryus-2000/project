@@ -52,7 +52,7 @@ def write_metrics_json(path, rows):
 def run_comparison(
     project_root,
     methods=None,
-    limit=100,
+    limit=None,
     num_frames=32,
     snippet_frames=16,
     smooth_kernel=5,
@@ -179,7 +179,7 @@ def parse_args():
     parser = argparse.ArgumentParser()
     parser.add_argument("--project-root", default=str(root))
     parser.add_argument("--methods", nargs="+", default=DEFAULT_METHODS)
-    parser.add_argument("--limit", default="100")
+    parser.add_argument("--limit", default="full")
     parser.add_argument("--num-frames", type=int, default=32)
     parser.add_argument("--snippet-frames", type=int, default=16)
     parser.add_argument("--smooth-kernel", type=int, default=5)
